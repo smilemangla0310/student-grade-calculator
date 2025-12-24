@@ -1,0 +1,18 @@
+Test Case 1:
+Input: Name = Priya, Marks = 85
+Expected Grade: B
+Message: Great job! You're doing well 👍
+
+Test Case 2:
+Input: Name = Arjun, Marks = 42
+Expected Grade: F
+Message: Don't give up! Study harder and you'll improve 💖
+
+Test Case 3:
+Input: Name = Meera, Marks = 92
+Expected Grade: A
+Message: Excellent work! Keep it up 🎉
+
+Test Case 4 (Invalid Input):
+Input: Marks = 120
+Expected Output: Error message asking for valid input
